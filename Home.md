@@ -49,7 +49,7 @@ When the game server is running, it will automatically detect when any changes h
 I will try my best to make to make any error messages intuitive for the types of errors that might be caused by common mistakes in level editing. However, you're seeing something that looks like gibberish, feel free to message me for help.
 
 ### Editing maps in Tiled
-To open a map in Tiled, select File>Open in Tiled and then navigate to the appropriate .tmx file (do NOT open the .json versions of our maps). From the game's main folder, the maps are located in `src/assets/tilemaps/`.
+To open a map in Tiled, select File>Open in Tiled and then navigate to the appropriate .tmx file (do NOT open the .json versions of our maps). From the game's main folder, the maps are located in `assets/tilemaps/`.
 
 Once the map is open, there are currently two layers available for you to edit, which are listed near the top left of the program: Platforms and Events.
 
@@ -67,10 +67,10 @@ The Events layer contains invisible objects that control the game's functionalit
     * Are there multiple styles of dialog box we want to use (e.g. one for narrator, one for other characters, etc)?
 
 #### Saving and exporting
-When you are ready to save the changes you've made to a level, you will need to both save the map and export it. Saving the map is just Command+S/Ctrl+S (or File>Save). You will then need to export it as a JSON file. The JSON file should be placed in the same directory (`src/assets/tilemaps/`) and should have the same name besides the extension (e.g. you should export `level1.tmx` to `level1.json`). You can export with Command+E/Ctrl+E (or File>Export). It may ask if you want to replace the existing file, to which you can click "Yes".
+When you are ready to save the changes you've made to a level, you will need to both save the map and export it. Saving the map is just Command+S/Ctrl+S (or File>Save). You will then need to export it as a JSON file. The JSON file should be placed in the same directory (`assets/tilemaps/`) and should have the same name besides the extension (e.g. you should export `level1.tmx` to `level1.json`). You can export with Command+E/Ctrl+E (or File>Export). It may ask if you want to replace the existing file, to which you can click "Yes".
 
 ### Editing tilesets in Tiled
-A tileset is the collection of 32x32 images that make up all the tiles in a map. To open a tileset in Tiled, select File>Open in Tiled and then navigate to the appropriate .tsx file. From the game's main folder, the tilesets are located in `src/assets/tilesets/`.
+A tileset is the collection of 32x32 images that make up all the tiles in a map. To open a tileset in Tiled, select File>Open in Tiled and then navigate to the appropriate .tsx file. From the game's main folder, the tilesets are located in `assets/tilesets/`.
 
 Each tile's properties can be edited in the panel on the left side of the program. The Type property does not currently do anything in the game engine, but it does allow you to define a name for each tile, which is nice. Ignore the Probability property; it currently does nothing. There are also several custom properties for our game engine:
 
@@ -85,7 +85,7 @@ To add new tiles, you will need to create a new 32x32 sprite and place it in the
 Tile collision hitboxes cannot be edited with Tiled; any non-square hitboxes will have to be manually programmed in.
 
 ### Editing art assets
-Except for tilesets, all images are located in the `src/assets/images/` folder. For existing images, you can edit them to your heart's content in whatever image editor you like, as long as you do not change the size or file format of the image. If there's a new image you would like to add, it will need to be programmed into the game first.
+Except for tilesets, all images are located in the `assets/images/` folder. For existing images, you can edit them to your heart's content in whatever image editor you like, as long as you do not change the size or file format of the image. If there's a new image you would like to add, it will need to be programmed into the game first.
 
 ## Building
 If you have a finished version of the game that you would like to deploy to web, you will first need to make a production build of the game with the command `npm run build`. This will generate a full copy of the game in the `dist/` directory of the game's main folder. You can then upload the contents of `dist/` to any web server and it should just work. This game consists entirely of static files, so you do not need to have any special software on your web server.
