@@ -23,8 +23,8 @@ Once the map is open, you'll want to pick a layer to edit. The layers are listed
 #### Platforms
 The Platforms layer contains all the tiles that make up the game world. You can see all the tiles near the bottom right of the program. The behavior of each tile and how the player can interact with it is defined by the tileset, which you can learn about in the [Editing tilesets in Tiled](#editing-tilesets-in-tiled) section below. You can learn more about editing the Platforms layer in the [Editing Tile Layers](https://doc.mapeditor.org/en/stable/manual/editing-tile-layers/) section of Tiled's manual.
 
-#### Mob Spawns
-The Mob Spawns layer defines the starting positions of all the mobs that will appear in this level. A "mob" is basically anything that moves in a level (e.g. the player, enemies, etc). This is an objects layer; you can learn more it in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
+#### Mobs
+The Mobs layer defines the starting positions of all the mobs that will appear in this level. A "mob" is basically anything that moves in a level (e.g. the player, enemies, etc). This is an objects layer; you can learn more it in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
 
 All the objects on this layer must be points, so use the 'Insert Point' tool to add them. When you add a point, you must set the "Type" property of the point to the name of mob type you want. Please also make sure that the points are at least one tile above the ground, to ensure they don't spawn out of bounds.
 
@@ -32,6 +32,9 @@ Here are the currently available types of mobs:
 
 * **Player**: The player's avatar (N.B. There must be precisely one of these in every map.)
 * **DinoDog**: A simple enemy
+  * Custom properties:
+    * **range**: DinoDog's AI will patrol left and right around the X coordinate where it spawned. The range defines how far it will go in one direction before turning around.
+    * **goLeft**: If checked, the DinoDog will be moving left when it spawns; otherwise, it'll be moving right.
 
 #### Events
 The Messages layer contains invisible triggers for messages to be shown to the player. This is an objects layer; you can learn more it in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
@@ -40,7 +43,7 @@ All Messages must be rectangles, so use the 'Insert Rectangle' tool to add them.
 
 * **AreaMessage**: This is currently the only type of message. An AreaMessage only appears while the player is standing within the rectangle, and it disappears as soon as they exit.
   * Custom properties:
-    * text: The text of the message to be displayed
+    * **text**: The text of the message to be displayed
 
 This system doesn't give the level designer much control yet, so it will likely be expanded in the future. Here are some possible new controls I could add to Tiled (let me know which options you want):
     * Does this message stop the player's movement until they dismiss it? (yes/no checkbox)
