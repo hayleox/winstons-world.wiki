@@ -1,6 +1,6 @@
 Welcome to the ktbgame wiki!
 
-* [Getting started](./Getting-started)
-* [Development basics](./Development-basics)
-* [Using Tiled](./Using-Tiled)
-* [Building](./Building)
+1. [Getting started](./Getting-started)
+1. [Development basics](./Development-basics)
+1. [Using Tiled](./Using-Tiled)
+1. [Building](./Building)
