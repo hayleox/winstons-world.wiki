@@ -43,9 +43,9 @@ All the objects on this layer must be points, so use the "Insert Point" tool to 
 Here are the currently available types of mobs:
 
 * **Player**: The player's avatar (N.B. There must be precisely one of these in every map.)
-* **DinoDog**: A simple enemy
+* **DinoDog**: A simple enemy which patrols the area around where it spawned. It will turn around either when it gets too far from its spawn, or when it runs into a wall.
   * Custom properties:
-    * **range**: DinoDog's AI will patrol left and right around the X coordinate where it spawned. The range defines how far it will go in one direction before turning around.
+    * **range**: The range defines how far DinoDog will walk from its spawn point (in either direction) before it decides to turn around. Note that DinoDogs are affected by ice physics, so they will slide a bit further out of the range when they're on ice. If you would like to disable the range (meaning it will only turn around if it hits a wall), set the range to -1.
     * **goLeft**: If checked, the DinoDog will be moving left when it spawns; otherwise, it'll be moving right.
 
 #### Events
