@@ -26,3 +26,6 @@ We are using the Tiled map editor to design all our levels. They have documentat
 When you open Tiled for the first time, you will first need to go to Tiled>Preferences (on Windows, this may be File>Preferences). Go to the General tab, and then turn on "Embed tilesets" and "Resolve object types and properties" under Export Options. These options are necessary for the game to be able to read the map once you export it.
 
 Next, go to View>Object Types Editor. This editor defines the custom object types that we use in the game. You will need to configure it to use our object types config file. In the pop-up, click the File menu and select "Choose Object Types File...". The config file can be found in the game's main folder, under `tiled/objecttypes.xml`
+
+## Next steps
+Now that you have everything installed, check out the [Development](../Development) page to start working on the game.
