@@ -25,7 +25,7 @@ When the game server is running, it will automatically detect when any changes h
 ## Using the JavaScript console
 Using the JavaScript console in your web browser, you can view error/debug messages from the game and issue commands to the game. You can quickly open the JS console with a keyboard shortcut; [this guide](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools#How_to_open_the_devtools_in_your_browser) shows how to do it on every browser and OS.
 
-Error messages will typically appear in red text in the console. I will try my best to make to make any error messages intuitive for the types of errors that might be caused by common mistakes in level editing. However, you're seeing something that looks like gibberish, feel free to message me for help.
+Error messages will typically appear in red text in the console. I will try my best to make to make any error messages intuitive for the types of errors that might be caused by common mistakes in level editing. However, if you're seeing something that looks like gibberish, feel free to message me for help.
 
 ### Console commands
 In addition to viewing messages, the console can also be used for sending commands. Some of the commands include variables which you can replace. When inputting text string variable, you must surround it with quotes (numbers and true/false values do not need quotes, however). Here are some particularly useful commands:
