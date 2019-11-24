@@ -74,7 +74,7 @@ In order to play your new level in the game, you will need to add it to the `ass
 To manually switch levels, you can use the `game.switchLevel(name)` command in the JavaScript console. See [Development basics § Using the JavaScript console](./Development-basics#using-the-javascript-console) for more info.
 
 ## Editing tilesets in Tiled
-A tileset is the collection of 32x32 images that make up all the tiles in a map. To open a tileset in Tiled, select File>Open in Tiled and then navigate to the appropriate .tsx file. From the game's main folder, the tilesets are located in `assets/tilesets/`.
+A tileset is the collection of 32x32 images that make up all the tiles in a map. To open a tileset in Tiled, select File>Open in Tiled and then navigate to the appropriate .tsx file. From the game's main folder, the tilesets are located in `assets/tilesets/`. At present, we are only using one tileset: `default`.
 
 ### Editing existing tiles
 Each tile's properties can be edited in the panel on the left side of the program. The Type property does not currently do anything in the game engine, but it does allow you to define a name for each tile, which is nice. Ignore the Probability property; it currently does nothing. There are also several custom properties for our game engine:
@@ -85,7 +85,14 @@ Each tile's properties can be edited in the panel on the left side of the progra
 
 There will likely be many more custom properties added as game development progresses.
 
-You may notice that Tiled has a feature to edit the collision hitboxes for tiles, but this is not supported by our game. All tiles will have a square hitbox; if you need a custom hitbox, it will have to be programmed in.
-
 ### Adding new tiles
-To add new tiles, you will need to create a new 32x32 sprite and place it in the directory for your tileset within `assets/tilesets/`. The sprite must be a PNG and it must be named like `X,Y-name.png`, where X and Y are the coordinates where it should appear within the tilesheet, starting from 0. For example, `1,3-whatever.png` would be placed in the 2nd row, 4th column. You'll then need to run `npm run make-tilesheet`. If you are editing a tileset other than the "default" one, you'll need to specify which tileset you're generating with `npm run make-tilesheet -- -n "NAME OF TILESET"`.
+To add new tiles, you will need to create a new 32x32 texture and place it in the directory for your tileset within `assets/tilesets/` (e.g. for the "default" tileset, place the textures in `assets/tilesets/default/`). The sprite must be a PNG, and it must be named like `X,Y-name.png`, where X and Y are the coordinates where it should appear within the tilesheet, starting from 0. For example, `1,3-dirt.png` would be placed in the 2nd row, 4th column. The 'name' part of the filename will be ignored by our toolset, so you can set it to whatever you like.
+
+> **Warning:** Once you have started using a particular tile in your maps, you should not change its X and Y coordinates. If you do, you will have to manually update the maps to use the new version of the tile.
+
+Once you have all the individual tiles correctly named within the directory, you'll need to generate the tilesheet. We have a script that combines all the textures into one big tilesheet image, which you can run in the terminal with the command: `npm run make-tilesheet`. If you are making a tilesheet other than the "default" one, you'll need to specify which tileset you're generating with: `npm run make-tilesheet -- -n "NAME OF TILESET"`.
+
+### Tile collision
+Currently, all tiles have a 32x32 square hitbox that covers their entire texture. This means that you should avoid using textures with large transparent sections, as the player will still be able to stand on the transparent parts.
+
+You may notice that Tiled has a feature to edit the collision hitboxes for tiles, but this is not supported by our physics engine. If you need a custom hitbox, it will have to be programmed in.
