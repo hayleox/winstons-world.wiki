@@ -58,10 +58,11 @@ All Messages must be rectangles, so use the 'Insert Rectangle' tool to add them.
     * **text**: The text of the message to be displayed
 
 This system doesn't give the level designer much control yet, so it will likely be expanded in the future. Here are some possible new controls I could add to Tiled (let me know which options you want):
-    * Does this message stop the player's movement until they dismiss it? (yes/no checkbox)
-    * Should this message only occur once, or every time the player enters the trigger area? (yes/no checkbox)
-    * What is the minimum time this message should remain visible? (number of milliseconds)
-    * Are there multiple styles of dialog box we want to use (e.g. one for narrator, one for other characters, etc)?
+
+* Does this message stop the player's movement until they dismiss it? (yes/no checkbox)
+* Should this message only occur once, or every time the player enters the trigger area? (yes/no checkbox)
+* What is the minimum time this message should remain visible? (number of milliseconds)
+* Are there multiple styles of dialog box we want to use (e.g. one for narrator, one for other characters, etc)?
 
 ### Saving and exporting
 When you are ready to save the changes you've made to a level, you will need to both save the map and export it. Saving the map is just Command+S/Ctrl+S (or File>Save). You will then need to export it as a JSON file. The JSON file should be placed in the same directory (`assets/tilemaps/`) and should have the same name besides the extension (e.g. you should export `level1.tmx` to `level1.json`). You can export with Command+E/Ctrl+E (or File>Export). It may ask if you want to replace the existing file, to which you can click "Yes".
