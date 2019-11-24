@@ -1,9 +1,10 @@
-This page will show you how to use Tiled, the software we use to edit our maps and tilesets. You may also want to refer to [Tiled's user manual](https://doc.mapeditor.org/en/stable/), but be aware that Tiled is a very complex tool and our game only supports a small portion of its features.
+This page will show you how to use Tiled, the software we use to edit our maps and tilesets.
 
 **N.B.** If you have not already set up Tiled for the first time, please see [Getting started § Setting up Tiled](./Getting-started#setting-up-tiled).
 
 **Table of Contents**
 
+* [Tiled user manual](#tiled-user-manual)
 * [Editing maps](#editing-maps)
   * [Layers](#layers)
     * [Platforms](#platforms)
@@ -14,6 +15,16 @@ This page will show you how to use Tiled, the software we use to edit our maps a
 * [Editing tilesets](#editing-tilesets)
   * [Editing existing tiles](#editing-existing-tiles)
   * [Adding new tiles](#adding-new-tiles)
+
+## Tiled user manual
+This wiki page covers a lot of the specifics of using Tiled as it relates to this game. For more general information about how to use Tiled, you should refer to [Tiled's user manual](https://doc.mapeditor.org/en/stable/). However, be aware that Tiled is a very complex tool, and our game only uses a small portion of its features. Virtually all of the features we're using are covered in the first six chapters of the Tiled manual:
+
+* [Introduction](https://doc.mapeditor.org/en/stable/manual/introduction/)
+* [Working with Layers](https://doc.mapeditor.org/en/stable/manual/layers/)
+* [Editing Tile Layers](https://doc.mapeditor.org/en/stable/manual/editing-tile-layers/)
+* [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/)
+* [Editing Tilesets](https://doc.mapeditor.org/en/stable/manual/editing-tilesets/)
+* [Custom Properties](https://doc.mapeditor.org/en/stable/manual/custom-properties/)
 
 ## Editing maps
 To open a map in Tiled, select File>Open in Tiled and then navigate to the appropriate .tmx file (do NOT open the .json versions of our maps). From the game's main folder, the maps are located in `assets/tilemaps/`.
