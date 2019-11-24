@@ -36,9 +36,9 @@ Once the map is open, you'll want to pick a layer to edit. The layers are listed
 The Platforms layer contains all the tiles that make up the game world. You can see all the tiles near the bottom right of the program. The behavior of each tile and how the player can interact with it is defined by the tileset, which you can learn about in the [Editing tilesets](#editing-tilesets) section below. You can learn more about editing the Platforms layer in the [Editing Tile Layers](https://doc.mapeditor.org/en/stable/manual/editing-tile-layers/) section of Tiled's manual.
 
 #### Mobs
-The Mobs layer defines the starting positions of all the mobs that will appear in this level. A "mob" is basically anything that moves in a level (e.g. the player, enemies, etc). This is an objects layer; you can learn more it in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
+The Mobs layer defines the starting positions of all the mobs that will appear in this level. A "mob" is basically anything that moves in a level (e.g. the player, enemies, etc). This is an objects layer, which you can learn more about in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
 
-All the objects on this layer must be points, so use the 'Insert Point' tool to add them. When you add a point, you must set the "Type" property of the point to the name of mob type you want. Please also make sure that the points are at least one tile above the ground, to ensure they don't spawn out of bounds.
+All the objects on this layer must be points, so use the "Insert Point" tool to add them. When you add a point, you must set the "Type" property of the point to the name of mob type you want. Please also make sure that the points are at least one tile above the ground, to ensure they don't spawn out of bounds.
 
 Here are the currently available types of mobs:
 
@@ -49,9 +49,9 @@ Here are the currently available types of mobs:
     * **goLeft**: If checked, the DinoDog will be moving left when it spawns; otherwise, it'll be moving right.
 
 #### Events
-The Messages layer contains invisible triggers for messages to be shown to the player. This is an objects layer; you can learn more it in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
+The Messages layer contains invisible triggers for messages to be shown to the player. This is an objects layer, which you can learn more about in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
 
-All Messages must be rectangles, so use the 'Insert Rectangle' tool to add them. When you add a point, you must set the "Type" property to the type of message you want, then set all the custom properties for that message type. Here are all the available message types:
+All messages must be rectangles, so use the "Insert Rectangle" tool to add them. When you add a point, you must set the "Type" property to the type of message you want, then set all the custom properties for that message type. Here are all the available message types:
 
 * **AreaMessage**: This is currently the only type of message. An AreaMessage only appears while the player is standing within the rectangle, and it disappears as soon as they exit.
   * Custom properties:
@@ -59,10 +59,10 @@ All Messages must be rectangles, so use the 'Insert Rectangle' tool to add them.
 
 This system doesn't give the level designer much control yet, so it will likely be expanded in the future. Here are some possible new controls I could add to Tiled (let me know which options you want):
 
-* Does this message stop the player's movement until they dismiss it? (yes/no checkbox)
-* Should this message only occur once, or every time the player enters the trigger area? (yes/no checkbox)
-* What is the minimum time this message should remain visible? (number of milliseconds)
-* Are there multiple styles of dialog box we want to use (e.g. one for narrator, one for other characters, etc)?
+* Messages that stop the game until the player presses a button?
+* Messages that appear only once (instead of every time the player re-enters the trigger area)?
+* Messages which use a timer to dictate when they disappear?
+* Messages with alternately-styled dialog boxes (e.g. one for narrator, one for other characters, etc)?
 
 ### Saving and exporting
 When you are ready to save the changes you've made to a level, you will need to both save the map and export it. Saving the map is just Command+S/Ctrl+S (or File>Save). You will then need to export it as a JSON file. The JSON file should be placed in the same directory (`assets/tilemaps/`) and should have the same name besides the extension (e.g. you should export `level1.tmx` to `level1.json`). You can export with Command+E/Ctrl+E (or File>Export). It may ask if you want to replace the existing file, to which you can click "Yes".
