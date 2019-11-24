@@ -1,0 +1,67 @@
+Tiled is the software we use to edit our maps and tilesets.
+
+**Table of Contents**
+
+* [Editing maps](#editing-maps)
+  * [Layers](#layers)
+    * [Platforms](#platforms)
+    * [Mob Spawns](#mob-spawns)
+    * [Messages](#messages)
+  * [Saving and exporting](#saving-and-exporting)
+* [Editing tilesets](#editing-tilesets)
+  * [Editing existing tiles](#editing-existing-tiles)
+  * [Adding new tiles](#adding-new-tiles)
+
+## Editing maps
+To open a map in Tiled, select File>Open in Tiled and then navigate to the appropriate .tmx file (do NOT open the .json versions of our maps). From the game's main folder, the maps are located in `assets/tilemaps/`.
+
+Once the map is open, you'll want to pick a layer to edit. The layers are listed near the top left of the program. The purpose of each layer is listed below.
+
+### Layers
+#### Platforms
+The Platforms layer contains all the tiles that make up the game world. You can see all the tiles near the bottom right of the program. The behavior of each tile and how the player can interact with it is defined by the tileset, which you can learn about in the "Editing tilesets in Tiled" section below. You can learn more about editing the Platforms layer in the [Editing Tile Layers](https://doc.mapeditor.org/en/stable/manual/editing-tile-layers/) section of Tiled's manual.
+
+#### Mob Spawns
+The Mob Spawns layer defines the starting positions of all the mobs that will appear in this level. A "mob" is basically anything that moves in a level (e.g. the player, enemies, etc). This is an objects layer; you can learn more it in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
+
+All the objects on this layer must be points, so use the 'Insert Point' tool to add them. When you add a point, you must set the "Type" property of the point to the name of mob type you want. Please also make sure that the points are at least one tile above the ground, to ensure they don't spawn out of bounds.
+
+Here are the currently available types of mobs:
+
+* **Player**: The player's avatar (N.B. There must be precisely one of these in every map.)
+* **DinoDog**: A simple enemy
+
+#### Events
+The Messages layer contains invisible triggers for messages to be shown to the player. This is an objects layer; you can learn more it in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
+
+All Messages must be rectangles, so use the 'Insert Rectangle' tool to add them. When you add a point, you must set the "Type" property to the type of message you want, then set all the custom properties for that message type. Here are all the available message types:
+
+* **AreaMessage**: This is currently the only type of message. An AreaMessage only appears while the player is standing within the rectangle, and it disappears as soon as they exit.
+  * Custom properties:
+    * text: The text of the message to be displayed
+
+This system doesn't give the level designer much control yet, so it will likely be expanded in the future. Here are some possible new controls I could add to Tiled (let me know which options you want):
+    * Does this message stop the player's movement until they dismiss it? (yes/no checkbox)
+    * Should this message only occur once, or every time the player enters the trigger area? (yes/no checkbox)
+    * What is the minimum time this message should remain visible? (number of milliseconds)
+    * Are there multiple styles of dialog box we want to use (e.g. one for narrator, one for other characters, etc)?
+
+### Saving and exporting
+When you are ready to save the changes you've made to a level, you will need to both save the map and export it. Saving the map is just Command+S/Ctrl+S (or File>Save). You will then need to export it as a JSON file. The JSON file should be placed in the same directory (`assets/tilemaps/`) and should have the same name besides the extension (e.g. you should export `level1.tmx` to `level1.json`). You can export with Command+E/Ctrl+E (or File>Export). It may ask if you want to replace the existing file, to which you can click "Yes".
+
+## Editing tilesets in Tiled
+A tileset is the collection of 32x32 images that make up all the tiles in a map. To open a tileset in Tiled, select File>Open in Tiled and then navigate to the appropriate .tsx file. From the game's main folder, the tilesets are located in `assets/tilesets/`.
+
+### Editing existing tiles
+Each tile's properties can be edited in the panel on the left side of the program. The Type property does not currently do anything in the game engine, but it does allow you to define a name for each tile, which is nice. Ignore the Probability property; it currently does nothing. There are also several custom properties for our game engine:
+
+* **collides**: If enabled, this tile will function as a platform/wall. If disabled, the player will pass through this tile (it will basically become background decoration).
+* **ice**: If enabled, this tile will turn on ice physics and thus be very slippery to walk on.
+* **kill**: If enabled, the player will instantly die if they touch this tile.
+
+There will likely be many more custom properties added as game development progresses.
+
+You may notice that Tiled has a feature to edit the collision hitboxes for tiles, but this is not supported by our game. All tiles will have a square hitbox; if you need a custom hitbox, it will have to be programmed in.
+
+### Adding new tiles
+To add new tiles, you will need to create a new 32x32 sprite and place it in the directory for your tileset within `assets/tilesets/`. The sprite must be a PNG and it must be named like `X,Y-name.png`, where X and Y are the coordinates where it should appear within the tilesheet, starting from 0. For example, `1,3-whatever.png` would be placed in the 2nd row, 4th column. You'll then need to run `npm run make-tilesheet`. If you are editing a tileset other than the "default" one, you'll need to specify which tileset you're generating with `npm run make-tilesheet -- -n "NAME OF TILESET"`.
