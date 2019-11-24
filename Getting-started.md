@@ -1,5 +1,12 @@
 Follow these instructions to set up the game on your own computer. The game should run on any OS, but I am on Mac, so the Windows instructions might not be perfect. (The game should also work fine on Linux, but I'm not going to provide Linux-specific instructions most of the time; if you're savvy enough to use Linux, you probably don't need as much help from me.)
 
+**Table of Contents**
+
+* [Prerequisites](#prerequisites)
+* [Installing the game](#installing-the-game)
+* [Setting up Tiled](#setting-up-tiled)
+* [Next steps](#next-steps)
+
 ## Prerequisites
 Before you can run this game on your computer, there's some software you will need. **Windows users:** Unless your computer is literally 10+ years old, use the "64-bit installer" links, not the 32-bit links.
 
@@ -20,7 +27,7 @@ Now, you need to clone the game repository to your computer. If you are using Gi
 
 Now, you will need to open the game's main folder in a terminal/command prompt. If you are using GitHub Desktop, they make this easy; simply click the Repository menu and select "Open in Terminal" or "Open in Command Prompt" (the message will vary based on your OS). From the terminal/command prompt (from now on I'm just gonna say "terminal") that opens, you will need to run this command to install the rest of the game's dependencies: `npm install`. Note that you may need to rerun this install command in the future if the project's dependencies change.
 
-## Setting up the Tiled map editor
+## Setting up Tiled
 We are using the Tiled map editor to design all our levels. They have documentation [over here](https://doc.mapeditor.org/en/stable/) which you can read, but you will also need more info which is specific to this game. Tiled is designed to work with a ton of games written with tons of different languages and systems. As a result, Tiled doesn't know the specifics of how our game works, so there are many features included in Tiled that will not actually do anything in our game, because I haven't added support for them.
 
 When you open Tiled for the first time, you will first need to go to Tiled>Preferences (on Windows, this may be File>Preferences). Go to the General tab, and then turn on "Embed tilesets" and "Resolve object types and properties" under Export Options. These options are necessary for the game to be able to read the map once you export it.
