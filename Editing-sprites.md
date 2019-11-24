@@ -2,6 +2,13 @@
 
 This page shows how to edit mobs' sprites and configure their animations.
 
+**Table of Contents**
+
+* [Pixel editing](#pixel-editing)
+* [File organization](#file-organization)
+* [Adding new spritesheets](#adding-new-spritesheets)
+* [Configuring animations](#configuring-animations)
+
 ## Pixel editing
 You can use whatever image editing software you like to edit your sprites. However, it is important that individual frames of a sprite animation be combined into a spritesheet, so you'll want to use a program that can do that automatically.
 
@@ -14,7 +21,7 @@ All spritesheet PNGs should go in the `assets/images/` folder. You are also welc
 
 When naming your files, it's best to use all lowercase with no spaces or unusual characters. Your filenames should match the name of the mob that they are for. If you have multiple spritesheets for a single mob, all the filenames should still begin with the name of the mob, followed by an underscore and a descriptor (e.g. `dinodog_walk.png`, `dinodog_jump.png`).
 
-## Adding spritesheets to the texture pack
+## Adding new spritesheets
 Any spritesheet that will be used in the game needs to be added to the texture pack config file, `assets/spritesheets.json`, which you can open in a text editor (e.g. Atom, Notepad, TextEdit, etc). Each spritesheet gets a JSON object that looks like this:
 ```
      {
