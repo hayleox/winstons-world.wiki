@@ -8,7 +8,7 @@ This page will show you how to use Tiled, the software we use to edit our maps a
 * [Editing maps](#editing-maps)
   * [Layers](#layers)
     * [Platforms](#platforms)
-    * [Mob Spawns](#mob-spawns)
+    * [Mobs](#mobs)
     * [Messages](#messages)
   * [Saving and exporting](#saving-and-exporting)
   * [Creating new maps](#creating-new-maps)
