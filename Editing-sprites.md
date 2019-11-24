@@ -48,7 +48,7 @@ Once you have added the spritesheets to `assets/spritesheets.json`, you can defi
     },
 ```
 
-This defines the "jump" animation for the "Example" mob. The "key" defines this. Every animation must have a key that begins with the name of the mob (written in CamelCase, i.e. the same way they are written in Tiled), then a colon (`:`), then the name of the animation. Every mob **must** have every one of these animations defined:
+By looking at the `key` value, we can see that this is the "jump" animation for the "Example" mob. Every animation must have a key that begins with the name of the mob (written in CamelCase, i.e. the same way they are written in Tiled), then a colon (`:`), then the name of the animation. Every mob **must** have every one of these animations defined:
 
 * **stand**: Plays whenever the mob is standing still on the ground (or more accurately, when the mob isn't _trying_ to move – this animation will also play if the mob is sliding on ice but not actively moving in either direction)
 * **jump**: Plays whenever the mob is not on the ground and has an upward velocity
