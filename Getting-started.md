@@ -5,6 +5,7 @@ Follow these instructions to set up the game on your own computer. The game shou
 * [Prerequisites](#prerequisites)
 * [Installing the game](#installing-the-game)
 * [Setting up Tiled](#setting-up-tiled)
+* [Learning Git](#learning-git)
 * [Next steps](#next-steps)
 
 ## Prerequisites
@@ -33,6 +34,11 @@ We are using the Tiled map editor to design all our levels. They have documentat
 When you open Tiled for the first time, you will first need to go to Tiled>Preferences (on Windows, this may be File>Preferences). Go to the General tab, and then turn on "Embed tilesets" and "Resolve object types and properties" under Export Options. These options are necessary for the game to be able to read the map once you export it.
 
 Next, go to View>Object Types Editor. This editor defines the custom object types that we use in the game. You will need to configure it to use our object types config file. In the pop-up, click the File menu and select "Choose Object Types File...". The config file can be found in the game's main folder, under `tiled/objecttypes.xml`
+
+## Learning Git
+Git is an extremely popular tool to manage code/assets/etc used by virtually every modern software project. It's basically like Dropbox or Google Drive or whatever, but with more structure – every time any file is changed, you have to "commit" it and give a description of your changes. The master copy of the game lives on GitHub (a popular Git provider which we're using), and everyone has their own working copy on their computer. You can freely mess with your local copy of the game, and not have to worry about breaking it for everyone else until you're ready to commit your changes.
+
+GitHub fortunately has a lot of tools and guides to make Git a lot easier to use. I recommend first following [their Hello World guide](https://guides.github.com/activities/hello-world/) to learn the very basics of Git and how to use GitHub's website, and then do [their tutorial for GitHub Desktop](https://help.github.com/en/desktop/getting-started-with-github-desktop/creating-your-first-repository-using-github-desktop), which is an app that runs on your computer (which you'll need in order to run the game on your computer).
 
 ## Next steps
 Now that you have everything installed, check out the [Development Basics](./Development-Basics) page to start working on the game.
