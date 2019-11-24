@@ -28,4 +28,4 @@ When you open Tiled for the first time, you will first need to go to Tiled>Prefe
 Next, go to View>Object Types Editor. This editor defines the custom object types that we use in the game. You will need to configure it to use our object types config file. In the pop-up, click the File menu and select "Choose Object Types File...". The config file can be found in the game's main folder, under `tiled/objecttypes.xml`
 
 ## Next steps
-Now that you have everything installed, check out the [Development](../Development) page to start working on the game.
+Now that you have everything installed, check out the [Development](./Development) page to start working on the game.
