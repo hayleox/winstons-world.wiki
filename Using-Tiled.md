@@ -73,7 +73,7 @@ In order to play your new level in the game, you will need to add it to the `ass
 
 To manually switch levels, you can use the `game.switchLevel(name)` command in the JavaScript console. See [Development basics § Using the JavaScript console](./Development-basics#using-the-javascript-console) for more info.
 
-## Editing tilesets in Tiled
+## Editing tilesets
 A tileset is the collection of 32x32 images that make up all the tiles in a map. To open a tileset in Tiled, select File>Open in Tiled and then navigate to the appropriate .tsx file. From the game's main folder, the tilesets are located in `assets/tilesets/`. At present, we are only using one tileset: `default`.
 
 ### Editing existing tiles
