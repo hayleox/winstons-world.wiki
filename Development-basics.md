@@ -2,17 +2,11 @@ Here's how you can work on the game, after you have everything installed.
 
 **Table of Contents**
 
-* [Learning Git](#learning-git)
 * [Running the game server](#running-the-game-server)
 * [Using the JavaScript console](#using-the-javascript-console)
   * [Console commands](#console-commands)
 * [Editing maps and tilesets](#editing-maps-and-tilesets)
 * [Editing art assets](#editing-art-assets)
-
-## Learning Git
-Git is an extremely popular tool to manage code/assets/etc used by virtually every modern software project. It's basically like Dropbox or Google Drive or whatever, but with more structure – every time any file is changed, you have to "commit" it and give a description of your changes. The master copy of the game lives on GitHub (a popular Git provider which we're using), and everyone has their own working copy on their computer. You can freely mess with your local copy of the game, and not have to worry about breaking it for everyone else until you're ready to commit your changes.
-
-GitHub fortunately has a lot of tools and guides to make Git a lot easier to use. I recommend first following [their Hello World guide](https://guides.github.com/activities/hello-world/) to learn the very basics of Git and how to use GitHub's website, and then do [their tutorial for GitHub Desktop](https://help.github.com/en/desktop/getting-started-with-github-desktop/creating-your-first-repository-using-github-desktop), which is an app that runs on your computer (which you'll need in order to run the game on your computer).
 
 ## Running the game server
 You can run a test server for the game with these commands in your terminal (access the terminal the same way you did during the "Installing the game" section above).
