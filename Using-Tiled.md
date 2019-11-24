@@ -1,4 +1,6 @@
-Tiled is the software we use to edit our maps and tilesets.
+This page will show you how to use Tiled, the software we use to edit our maps and tilesets. You may also want to refer to [Tiled's user manual](https://doc.mapeditor.org/en/stable/), but be aware that Tiled is a very complex tool and our game only supports a small portion of its features.
+
+**N.B.** If you have not already set up Tiled for the first time, please see [Getting started § Setting up Tiled](./Getting-started#setting-up-tiled).
 
 **Table of Contents**
 
@@ -19,7 +21,7 @@ Once the map is open, you'll want to pick a layer to edit. The layers are listed
 
 ### Layers
 #### Platforms
-The Platforms layer contains all the tiles that make up the game world. You can see all the tiles near the bottom right of the program. The behavior of each tile and how the player can interact with it is defined by the tileset, which you can learn about in the "Editing tilesets in Tiled" section below. You can learn more about editing the Platforms layer in the [Editing Tile Layers](https://doc.mapeditor.org/en/stable/manual/editing-tile-layers/) section of Tiled's manual.
+The Platforms layer contains all the tiles that make up the game world. You can see all the tiles near the bottom right of the program. The behavior of each tile and how the player can interact with it is defined by the tileset, which you can learn about in the [Editing tilesets in Tiled](#editing-tilesets-in-tiled) section below. You can learn more about editing the Platforms layer in the [Editing Tile Layers](https://doc.mapeditor.org/en/stable/manual/editing-tile-layers/) section of Tiled's manual.
 
 #### Mob Spawns
 The Mob Spawns layer defines the starting positions of all the mobs that will appear in this level. A "mob" is basically anything that moves in a level (e.g. the player, enemies, etc). This is an objects layer; you can learn more it in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
