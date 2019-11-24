@@ -10,6 +10,7 @@ This page will show you how to use Tiled, the software we use to edit our maps a
     * [Mob Spawns](#mob-spawns)
     * [Messages](#messages)
   * [Saving and exporting](#saving-and-exporting)
+  * [Creating new maps](#creating-new-maps)
 * [Editing tilesets](#editing-tilesets)
   * [Editing existing tiles](#editing-existing-tiles)
   * [Adding new tiles](#adding-new-tiles)
@@ -53,6 +54,13 @@ This system doesn't give the level designer much control yet, so it will likely 
 
 ### Saving and exporting
 When you are ready to save the changes you've made to a level, you will need to both save the map and export it. Saving the map is just Command+S/Ctrl+S (or File>Save). You will then need to export it as a JSON file. The JSON file should be placed in the same directory (`assets/tilemaps/`) and should have the same name besides the extension (e.g. you should export `level1.tmx` to `level1.json`). You can export with Command+E/Ctrl+E (or File>Export). It may ask if you want to replace the existing file, to which you can click "Yes".
+
+### Creating new maps
+The easiest way to create is a new map is to simply copy an existing .tmx file to use as the basis for your new level. When naming your new .tmx file, please avoid using spaces or unusual/special characters.
+
+In order to play your new level in the game, you will need to add it to the `assets/levels.json` file. Open `levels.json` in a text editor (e.g. Atom, Notepad, TextEdit, etc) and add your level to the `list` array. All the levels in the list must be in quotation marks and separated by commas.
+
+To manually switch levels, you can use the `game.switchLevel(name)` command in the JavaScript console. See [Development basics § Using the JavaScript console](./Development-basics#using-the-javascript-console) for more info.
 
 ## Editing tilesets in Tiled
 A tileset is the collection of 32x32 images that make up all the tiles in a map. To open a tileset in Tiled, select File>Open in Tiled and then navigate to the appropriate .tsx file. From the game's main folder, the tilesets are located in `assets/tilesets/`.
