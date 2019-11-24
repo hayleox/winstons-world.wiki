@@ -1,0 +1,28 @@
+Follow these instructions to set up the game on your own computer. The game should run on any OS, but I am on Mac, so the Windows instructions might not be perfect. (The game should also work fine on Linux, but I'm not going to provide Linux-specific instructions most of the time; if you're savvy enough to use Linux, you probably don't need as much help from me.)
+
+## Prerequisites
+Before you can run this game on your computer, there's some software you will need. **Windows users:** Unless your computer is literally 10+ years old, use the "64-bit installer" links, not the 32-bit links.
+
+* [GitHub Desktop](https://desktop.github.com) (once you have installed it, be sure to login to your GitHub account)
+    * (If you're experienced with Git, you can use the command-line or another Git client; however, all instructions in this guide will be tailored to GitHub Desktop.)
+* [Node.js](https://nodejs.org/en/download/) (stick with "LTS"; don't select "Current")
+* [Tiled map editor](https://thorbjorn.itch.io/tiled) (they'll try to get you to donate when you click Download, but you can hit "No thanks, just take me to the downloads" to get it for free)
+
+If you plan to work on game art, you might want some art software installed. If you have Photoshop, great; if not, [GIMP](https://www.gimp.org/) is a free alternative.
+
+## Installing the game
+Now, you need to clone the game repository to your computer. If you are using GitHub, simply go to the [main page for this repository](https://github.com/oxguy3/ktbgame) and click the green "Clone or download" button, then click "Open in Desktop". Alternatively, you can open GitHub Desktop manually and follow the instructions they provide for cloning a repository.
+
+> **N.B.** Henceforth, when I talk about "the game's main folder", I am referring to the folder where you have the game cloned on your computer. If you are using GitHub Desktop, this will likely be in your Documents folder under `GitHub/`. The folder path will probably be something like this:
+> 
+> * Windows: `C:\Users\YOURNAME\Documents\GitHub\ktbgame`
+> * Mac: `/Users/YOURNAME/Documents/GitHub/ktbgame`
+
+Now, you will need to open the game's main folder in a terminal/command prompt. If you are using GitHub Desktop, they make this easy; simply click the Repository menu and select "Open in Terminal" or "Open in Command Prompt" (the message will vary based on your OS). From the terminal/command prompt (from now on I'm just gonna say "terminal") that opens, you will need to run this command to install the rest of the game's dependencies: `npm install`. Note that you may need to rerun this install command in the future if the project's dependencies change.
+
+## Setting up the Tiled map editor
+We are using the Tiled map editor to design all our levels. They have documentation [over here](https://doc.mapeditor.org/en/stable/) which you can read, but you will also need more info which is specific to this game. Tiled is designed to work with a ton of games written with tons of different languages and systems. As a result, Tiled doesn't know the specifics of how our game works, so there are many features included in Tiled that will not actually do anything in our game, because I haven't added support for them.
+
+When you open Tiled for the first time, you will first need to go to Tiled>Preferences (on Windows, this may be File>Preferences). Go to the General tab, and then turn on "Embed tilesets" and "Resolve object types and properties" under Export Options. These options are necessary for the game to be able to read the map once you export it.
+
+Next, go to View>Object Types Editor. This editor defines the custom object types that we use in the game. You will need to configure it to use our object types config file. In the pop-up, click the File menu and select "Choose Object Types File...". The config file can be found in the game's main folder, under `tiled/objecttypes.xml`
