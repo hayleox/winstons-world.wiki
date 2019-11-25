@@ -24,8 +24,9 @@ Error messages will typically appear in red text in the console. I will try my b
 ### Console commands
 In addition to viewing messages, the console can also be used for sending commands. Some of the commands include variables which you can replace. When inputting a text variable, you must surround it with quotes (numbers and true/false values do not need quotes, however). Here are some particularly useful commands:
 
-* `game.switchLevel(name)` – Switches to the level `name`.
-  * example: `game.switchLevel("test1")` – Switches to the level "test1".
+* `game.level = name` – Switches to the level `name`.
+  * example: `game.level = "test1"` – Switches to the level "test1".
+* `game.level` – Shows the current level
 * `scene.debug = true` – Turns on debug mode (change `true` to `false` to turn it off). Debug mode can also be toggled with the backtick/tilde key.
 * `scene.player.damage()` – Kills the player.
 * `scene.mobFactory.make(type, x, y)` – Creates a mob of a given type at coordinates (x, y). The mob types are the same as those that can be added to the Mobs layer in Tiled.
