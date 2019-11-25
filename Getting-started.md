@@ -34,6 +34,7 @@ In order to keep things simple, I'm going to set out some terminology and shorth
 * When I write `like this`, I am typically referring either a command (i.e. to run in a terminal), a file path (e.g. `assets/images/player.png`), or some other bit of code or technical stuff.
   * If I am talking about the path to a folder, I usually leave a trailing slash (`/`) to make it clear that I'm talking about a folder rather than a file (e.g. `assets/images/`)
 * Henceforth, instead of writing out instructions such as "click the File menu and select 'Save As'" or "click the Edit menu and select 'Copy'", I will use this shorthand: "go to _File>Save As_" or "go to _Edit>Copy_".
+* I use the abbreviation "N.B." a lot; this just means "hey, this bit is important". (If you're curious, it stands for ["nota bene"](https://en.wikipedia.org/wiki/Nota_bene).)
 
 ## Setting up Tiled
 We are using the Tiled map editor to design all our levels. They have documentation [over here](https://doc.mapeditor.org/en/stable/) which you can read, but you will also need more info which is specific to this game. Tiled is designed to work with a ton of games written with tons of different languages and systems. As a result, Tiled doesn't know the specifics of how our game works, so there are many features included in Tiled that will not actually do anything in our game, because I haven't added support for them.
