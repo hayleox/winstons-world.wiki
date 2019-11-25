@@ -24,13 +24,28 @@ Error messages will typically appear in red text in the console. I will try my b
 ### Console commands
 In addition to viewing messages, the console can also be used for sending commands. Some of the commands include variables which you can replace. When inputting a text variable, you must surround it with quotes (numbers and true/false values do not need quotes, however). Here are some particularly useful commands:
 
-* `game.level = name` – Switches to the level `name`.
-  * example: `game.level = "test1"` – Switches to the level "test1".
-* `game.level` – Shows the name of the current level
-* `scene.debug = true` – Turns on debug mode (change `true` to `false` to turn it off). Debug mode can also be toggled with the backtick/tilde key.
-* `scene.player.damage()` – Kills the player.
-* `scene.mobFactory.make(type, x, y)` – Creates a mob of a given type at coordinates (x, y). The mob types are the same as those that can be added to the Mobs layer in Tiled.
-  * example: `scene.mobFactory.make("DinoDog", 100, 200)` – Creates a DinoDog at x=100, y=200.
+* **Level switching**
+  * **`game.level`** – Shows the name of the current level
+  * **`game.level = name`** – Switches to the level `name`
+    * example: `game.level = "test1"` – Switches to the level "test1"
+  * **`game.settings.startScene = name`** – Allows you to bypass the title screen and go directly to the level/scene `name` when the game loads
+    * example: `game.settings.startScene = "test1"` – Sets the level "test1" to launch as soon as the game loads
+    * to disable: `game.settings.startScene = null`
+* **Mobs**
+  * **`scene.mobs.children.entries`** – Lists all the mobs in the level.
+  * You can access the Player mob with `scene.player`, and you can access any mob with `scene.mobs.children.entries[n]` (where `n` is the mob's number in the list from the previous command). The following commands can be run on any mob:
+    * **`mob.damage()`** – Kills the mob
+      * example: `scene.player.damage()` – Kills the player
+      * example: `scene.mobs.children.entries[1].damage()` – Kills the 2nd mob on the level
+    * **`mob.walkVel = n`** – Sets the walk speed to `n`
+    * **`mob.jumpVel = n`** – Sets the jump speed to `n`
+    * **`mob.iceAccel = n`** – Sets the ice physics acceleration to `n`
+    * Any of the functions/variables available for ArcadeSprites, as listed [in Phaser's API docs](https://photonstorm.github.io/phaser3-docs/Phaser.Physics.Arcade.Sprite.html).
+  * **`scene.mobFactory.make(type, x, y)`** – Creates a mob of a given type at coordinates (x, y). The mob types are the same as those that can be added to the Mobs layer in Tiled.
+    * example: `scene.mobFactory.make("DinoDog", 100, 200)` – Creates a DinoDog at x=100, y=200
+* **Physics**
+  * **`scene.debug = true`** – Turns on physics debug mode. Debug mode can also be toggled with the backtick/tilde key.
+    * to disable: `scene.debug = false`
 
 For programmers or advanced users, you can change just about anything using the global variable `game`, which contains the [Phaser.Game](https://photonstorm.github.io/phaser3-docs/Phaser.Game.html) instance. Additionally, the global variable `scene` contains a reference to the current GameScene instance (assuming there is one).
 
