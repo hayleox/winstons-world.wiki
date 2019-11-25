@@ -31,6 +31,8 @@ In order to keep things simple, I'm going to set out some terminology and shorth
   * Windows: `C:\Users\YOURNAME\Documents\GitHub\ktbgame`
   * Mac: `/Users/YOURNAME/Documents/GitHub/ktbgame`
 * It's very tedious to always put "terminal/command prompt", so henceforth, I will just use one or the other (they are basically synonymous).
+* When I write `like this`, I am typically referring either a command (i.e. to run in a terminal), a file path (e.g. `assets/images/player.png`), or something similar.
+  * If I am talking about the path to a folder, I usually leave a trailing slash (`/`) to make it clear that I'm talking about a folder rather than a file (e.g. `assets/images/`)
 * Henceforth, instead of writing out instructions such as "click the File menu and select 'Save As'" or "click the Edit menu and select 'Copy'", I will use this shorthand: "go to _File>Save As_" or "go to _Edit>Copy_".
 
 ## Setting up Tiled
