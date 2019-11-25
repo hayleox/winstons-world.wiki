@@ -31,9 +31,15 @@ Now, you will need to open the game's main folder in a terminal/command prompt. 
 ## Setting up Tiled
 We are using the Tiled map editor to design all our levels. They have documentation [over here](https://doc.mapeditor.org/en/stable/) which you can read, but you will also need more info which is specific to this game. Tiled is designed to work with a ton of games written with tons of different languages and systems. As a result, Tiled doesn't know the specifics of how our game works, so there are many features included in Tiled that will not actually do anything in our game, because I haven't added support for them.
 
-When you open Tiled for the first time, you will first need to go to Tiled>Preferences (on Windows, this may be File>Preferences). Go to the General tab, and then turn on "Embed tilesets" and "Resolve object types and properties" under Export Options. These options are necessary for the game to be able to read the map once you export it.
+When you open Tiled for the first time, you will first need to go to Tiled>Preferences (on Windows, this may be File>Preferences). Go to the General tab, and then turn on "Embed tilesets", "Detach templates", and "Resolve object types and properties" under Export Options. These options are necessary for the game to be able to read the map once you export it.
 
 Next, go to View>Object Types Editor. This editor defines the custom object types that we use in the game. You will need to configure it to use our object types config file. In the pop-up, click the File menu and select "Choose Object Types File...". The config file can be found in the game's main folder, under `tiled/objecttypes.xml`
+
+Next, go to View>Views and Toolbars, and select Templates. You'll need to place the Templates panel somewhere in your workspace; you can move it wherever you like, but I recommend putting it in the left column below the Properties panel. In the Templates panel, click the folder icon in the bottom-left corner, navigate to the game repository's main folder, then go to `tiled/templates` and open that folder. The Templates panel will now show all of our project's template on the left, and a preview pane on the right. The preview pane isn't all that useful, so I recommend hiding it by clicking the vertical divider in the middle and dragging it all the way to the right.
+
+Here is how I've chosen to layout my workspace (you can see the Templates panel added in the bottom-left):
+
+![My workspace layout in Tiled](https://i.imgur.com/KgLGhFf.png)
 
 ## Learning Git
 Git is an extremely popular tool to manage code/assets/etc used by virtually every modern software project. It's basically like Dropbox or Google Drive or whatever, but with more structure – every time any file is changed, you have to "commit" it and give a description of your changes. The master copy of the game lives on GitHub (a popular Git provider which we're using), and everyone has their own working copy on their computer. You can freely mess with your local copy of the game, and not have to worry about breaking it for everyone else until you're ready to commit your changes.
