@@ -31,7 +31,7 @@ Now, you will need to open the game's main folder in a terminal/command prompt. 
 ## Setting up Tiled
 We are using the Tiled map editor to design all our levels. They have documentation [over here](https://doc.mapeditor.org/en/stable/) which you can read, but you will also need more info which is specific to this game. Tiled is designed to work with a ton of games written with tons of different languages and systems. As a result, Tiled doesn't know the specifics of how our game works, so there are many features included in Tiled that will not actually do anything in our game, because I haven't added support for them.
 
-When you open Tiled for the first time, go to View>Object Types Editor. This editor defines the custom object types that we use in the game. You will need to configure it to use our object types config file. In the pop-up, click the File menu and select "Choose Object Types File...". The config file can be found in the game's main folder, under `tiled/objecttypes.xml`
+When you open Tiled for the first time, go to View>Object Types Editor. This editor defines the custom object types that we use in the game. You will need to configure it to use our object types config file. In the pop-up, click the File menu and select "Choose Object Types File...". The config file can be found in the game's main folder, under `tiled/objecttypes.xml`.
 
 Next, you will first need to go to Tiled>Preferences (on Windows, this may be File>Preferences). Go to the General tab, and then turn on "Embed tilesets", "Detach templates", and "Resolve object types and properties" under Export Options. These options are necessary for the game to be able to read the map once you export it.
 
