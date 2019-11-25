@@ -4,6 +4,7 @@ Follow these instructions to set up the game on your own computer. The game shou
 
 * [Prerequisites](#prerequisites)
 * [Installing the game](#installing-the-game)
+* [Some terminology](#some-terminology)
 * [Setting up Tiled](#setting-up-tiled)
 * [Learning Git](#learning-git)
 * [Next steps](#next-steps)
