@@ -26,7 +26,7 @@ In addition to viewing messages, the console can also be used for sending comman
 
 * `game.level = name` – Switches to the level `name`.
   * example: `game.level = "test1"` – Switches to the level "test1".
-* `game.level` – Shows the current level
+* `game.level` – Shows the name of the current level
 * `scene.debug = true` – Turns on debug mode (change `true` to `false` to turn it off). Debug mode can also be toggled with the backtick/tilde key.
 * `scene.player.damage()` – Kills the player.
 * `scene.mobFactory.make(type, x, y)` – Creates a mob of a given type at coordinates (x, y). The mob types are the same as those that can be added to the Mobs layer in Tiled.
