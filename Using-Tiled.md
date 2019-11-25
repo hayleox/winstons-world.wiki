@@ -28,7 +28,7 @@ This wiki page covers a lot of the specifics of using Tiled as it relates to thi
 * [Using Templates](https://doc.mapeditor.org/en/stable/manual/using-templates/)
 
 ## Editing maps
-To open a map in Tiled, select File>Open in Tiled and then navigate to the appropriate .tmx file (do NOT open the .json versions of our maps). From the game's main folder, the maps are located in `assets/tilemaps/`.
+To open a map in Tiled, select _File>Open in Tiled_ and then navigate to the appropriate .tmx file (do NOT open the .json versions of our maps). From the game's main folder, the maps are located in `assets/tilemaps/`.
 
 Once the map is open, you'll want to pick a layer to edit. The layers are listed near the top left of the program. The purpose of each layer is listed below.
 
@@ -66,7 +66,7 @@ This system doesn't give the level designer much control yet, so it will likely 
 * Messages with alternately-styled dialog boxes (e.g. one for narrator, one for other characters, etc)?
 
 ### Saving and exporting
-When you are ready to save the changes you've made to a level, you will need to both save the map and export it. Saving the map is just Command+S/Ctrl+S (or File>Save). You will then need to export it as a JSON file. The JSON file should be placed in the same directory (`assets/tilemaps/`) and should have the same name besides the extension (e.g. you should export `level1.tmx` to `level1.json`). You can export with Command+E/Ctrl+E (or File>Export). It may ask if you want to replace the existing file, to which you can click "Yes".
+When you are ready to save the changes you've made to a level, you will need to both save the map and export it. Saving the map is just Command+S/Ctrl+S (or _File>Save_). You will then need to export it as a JSON file. The JSON file should be placed in the same directory (`assets/tilemaps/`) and should have the same name besides the extension (e.g. you should export `level1.tmx` to `level1.json`). You can export with Command+E/Ctrl+E (or _File>Export_). It may ask if you want to replace the existing file – as long as the filename is correct, you can click "Yes".
 
 ### Creating new maps
 The easiest way to create is a new map is to simply copy an existing .tmx file to use as the basis for your new level. When naming your new .tmx file, please avoid using spaces or unusual/special characters.
@@ -76,7 +76,7 @@ In order to play your new level in the game, you will need to add it to the `ass
 To manually switch levels, you can use the `game.switchLevel(name)` command in the JavaScript console. See [Development basics § Using the JavaScript console](./Development-basics#using-the-javascript-console) for more info.
 
 ## Editing tilesets
-A tileset is the collection of 32x32 images that make up all the tiles in a map. To open a tileset in Tiled, select File>Open in Tiled and then navigate to the appropriate .tsx file. From the game's main folder, the tilesets are located in `assets/tilesets/`. At present, we are only using one tileset: `default`.
+A tileset is the collection of 32x32 images that make up all the tiles in a map. To open a tileset in Tiled, select _File>Open in Tiled_ and then navigate to the appropriate .tsx file. From the game's main folder, the tilesets are located in `assets/tilesets/`. This game only uses one tileset: `default`. (There is another tileset called `mobs`, but it works a little bit differently and should not be used for normal map tiles).
 
 ### Editing existing tiles
 Each tile's properties can be edited in the panel on the left side of the program. The Type property does not currently do anything in the game engine, but it does allow you to define a name for each tile, which is nice. Ignore the Probability property; it currently does nothing. There are also several custom properties for our game engine:
@@ -102,4 +102,4 @@ In order to keep things simple, we're only going to use one tileset (the "defaul
 ### Tile collision
 Currently, all tiles have a 32x32 square hitbox that covers their entire texture. This means that you should avoid using textures with large transparent sections, as the player will still be able to stand on the transparent parts.
 
-You may notice that Tiled has a feature to edit the collision hitboxes for tiles, but this is not supported by our physics engine. If you need a custom hitbox, it will have to be programmed in.
+You may notice that Tiled has a feature to edit the collision hitboxes for tiles. However, this feature is not supported by our physics engine; any changes you make to the hitbox will not show up in the game. If you need a custom hitbox, it will have to be specially programmed in.
