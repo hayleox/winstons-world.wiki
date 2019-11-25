@@ -17,7 +17,7 @@ This page will show you how to use Tiled, the software we use to edit our maps a
   * [Adding new tiles](#adding-new-tiles)
 
 ## Tiled user manual
-This wiki page covers a lot of the specifics of using Tiled as it relates to this game. For more general information about how to use Tiled, you should refer to [Tiled's user manual](https://doc.mapeditor.org/en/stable/). However, be aware that Tiled is a very complex tool, and our game only uses a small portion of its features. Virtually all of the features we're using are covered in the first six chapters of the Tiled manual:
+This wiki page covers a lot of the specifics of using Tiled as it relates to this game. For more general information about how to use Tiled, you should refer to [Tiled's user manual](https://doc.mapeditor.org/en/stable/). However, be aware that Tiled is a very complex tool, and our game only uses a small portion of its features. Virtually all of the features we're using are covered in the first seven chapters of the Tiled manual:
 
 * [Introduction](https://doc.mapeditor.org/en/stable/manual/introduction/)
 * [Working with Layers](https://doc.mapeditor.org/en/stable/manual/layers/)
@@ -25,6 +25,7 @@ This wiki page covers a lot of the specifics of using Tiled as it relates to thi
 * [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/)
 * [Editing Tilesets](https://doc.mapeditor.org/en/stable/manual/editing-tilesets/)
 * [Custom Properties](https://doc.mapeditor.org/en/stable/manual/custom-properties/)
+* [Using Templates](https://doc.mapeditor.org/en/stable/manual/using-templates/)
 
 ## Editing maps
 To open a map in Tiled, select File>Open in Tiled and then navigate to the appropriate .tmx file (do NOT open the .json versions of our maps). From the game's main folder, the maps are located in `assets/tilemaps/`.
@@ -38,7 +39,7 @@ The Platforms layer contains all the tiles that make up the game world. You can 
 #### Mobs
 The Mobs layer defines the starting positions of all the mobs that will appear in this level. A "mob" is basically anything that moves in a level (e.g. the player, enemies, etc). This is an objects layer, which you can learn more about in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
 
-All the objects on this layer must be points, so use the "Insert Point" tool to add them. When you add a point, you must set the "Type" property of the point to the name of mob type you want. Please also make sure that the points are at least one tile above the ground, to ensure they don't spawn out of bounds.
+All the available mobs can be found in Mobs folder of the Templates panel. Make sure you have the Mobs layer selected, then just drag-and-drop the template you want into the map. To ensure that your mobs don't end up out of bounds, make sure that your mobs don't overlap with any solid tiles.
 
 Here are the currently available types of mobs:
 
@@ -48,10 +49,10 @@ Here are the currently available types of mobs:
     * **range**: The range defines how far DinoDog will walk from its spawn point (in either direction) before it decides to turn around. Note that DinoDogs are affected by ice physics, so they will slide a bit further out of the range when they're on ice. If you would like to disable the range (meaning it will only turn around if it hits a wall), set the range to -1.
     * **goLeft**: If checked, the DinoDog will be moving left when it spawns; otherwise, it'll be moving right.
 
-#### Events
+#### Messages
 The Messages layer contains invisible triggers for messages to be shown to the player. This is an objects layer, which you can learn more about in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
 
-All messages must be rectangles, so use the "Insert Rectangle" tool to add them. When you add a point, you must set the "Type" property to the type of message you want, then set all the custom properties for that message type. Here are all the available message types:
+All the available mobs can be found in Messages folder of the Templates panel. Make sure you have the Messages layer selected, then just drag-and-drop the template you want into the map. Once you've placed a message, you can grab the arrow-shaped handholds to resize it. Here are all the available message types:
 
 * **AreaMessage**: This is currently the only type of message. An AreaMessage only appears while the player is standing within the rectangle, and it disappears as soon as they exit.
   * Custom properties:
