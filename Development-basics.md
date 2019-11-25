@@ -28,7 +28,7 @@ In addition to viewing messages, the console can also be used for sending comman
   * **`game.level`** – Shows the name of the current level
   * **`game.level = name`** – Switches to the level `name`
     * example: `game.level = "test1"` – Switches to the level "test1"
-  * **`game.settings.startScene = name`** – Allows you to bypass the title screen and go directly to the level/scene `name` when the game loads
+  * **`game.settings.startScene = name`** – Allows you to bypass the title screen and go directly to the level/scene `name` when the game loads (Note: This command affects what'll happen _the next time_ the game loads, but doesn't have any immediate effect.)
     * example: `game.settings.startScene = "test1"` – Sets the level "test1" to launch as soon as the game loads
     * to disable: `game.settings.startScene = null`
 * **Mobs**
