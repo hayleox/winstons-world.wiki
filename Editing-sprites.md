@@ -14,7 +14,7 @@ You can use whatever image editing software you like to edit your sprites. Howev
 
 The main pixel editing program we're using is [Piskel](https://www.piskelapp.com/), which is free and runs in your web browser. To save your work as a .piskel file, click the Save button then select "Save offline as file". To load a .piskel file, click the Save button, then select "Browse .piskel files" and choose your file.
 
-To export your spritesheet for use with the game, first click the Export button. Make sure the scale is set to 1.0x and that the resolution is correct, then click the PNG tab. Under "Spritesheet layout options", I recommend setting the Columns to the maximum possible value. Under "Spritesheet file export", click "Download" to get your PNG spritesheet.
+To export your spritesheet for use with the game, first click the Export button. Make sure the scale is set to 1.0x and that the resolution is correct, then click the "PNG" tab. Under "Spritesheet layout options", I recommend setting the Columns to the maximum possible value. Under "Spritesheet file export", click "Download" to get your PNG spritesheet.
 
 ## File organization
 All spritesheet PNGs should go in the `assets/images/` folder. You are also welcome to put your .piskel files here, but currently I believe we are keeping these in a Google Drive folder.
