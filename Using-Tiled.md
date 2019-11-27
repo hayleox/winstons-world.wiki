@@ -58,6 +58,8 @@ All the available mobs can be found in Messages folder of the Templates panel. M
   * Custom properties:
     * **text**: The text of the message to be displayed
 
+All text fields use the font [Fool](https://arcade.itch.io/fool), which has a fairly limited character set, so you might not be able to use some punctuation (you can see the full character set at that link. In addition, the text fields also support displaying keyboard and gamepad icons; for example, you can do `Press <button_a> to jump!`. All the names of supported characters are listed in [`src/Utils/buttonchars.js`](https://github.com/oxguy3/ktbgame/blob/master/src/Utils/buttonchars.js); you must surround the names with angle brackets (`<>`) to use them. The corresponding icons can be seen in [`assets/fonts/foolplus.png`](https://github.com/oxguy3/ktbgame/blob/master/assets/fonts/foolplus.png) (this image also includes all the Fool font characters, but in a jumbled order).
+
 This system doesn't give the level designer much control yet, so it will likely be expanded in the future. Here are some possible new controls I could add to Tiled (let me know which options you want):
 
 * Messages that stop the game until the player presses a button?
