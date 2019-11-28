@@ -1,3 +1,4 @@
+* [Home](./Home)
 * [Getting started](./Getting-started)
 * [Playtesting](./Playtesting)
 * Art and game design
