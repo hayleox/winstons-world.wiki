@@ -3,7 +3,7 @@ Welcome to the ktbgame wiki!
 * [Getting started](./Getting-started)
 * [Playtesting](./Playtesting)
 * Art and game design
-  * [Using Tiled](./Using-Tiled)
+  * [Intro to Tiled](./Intro-to-Tiled)
   * [Level maps](./Level-maps)
   * [Tilesets](./Tilesets)
   * [Character sprites](./Character-sprites)
