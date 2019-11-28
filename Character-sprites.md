@@ -1,5 +1,3 @@
-**WARNING: THIS FUNCTIONALITY IS STILL BEING DEVELOPED AND MAY CHANGE SIGNIFICANTLY!**
-
 This page shows how to edit mobs' sprites and configure their animations.
 
 **Table of Contents**
