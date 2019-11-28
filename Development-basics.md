@@ -19,8 +19,8 @@ When the game server is running, it will automatically detect when any changes h
 ## Using the JavaScript console
 Using the JavaScript console in your web browser, you can view error/debug messages from the game and issue commands to the game. Here's the keyboard shortcuts to open the JavaScript console in most popular browsers (note that on some laptops, you have to hold Fn while pressing F12):
 
-* Chrome: Command+Option+J (Mac) or Ctrl+Shift+J (Windows) or F12 (either)
-* Firefox: Command+Option+K (Mac) or Ctrl+Shift+K (Windows) or F12 (either)
+* Chrome: Command+Option+J (Mac) or Ctrl+Shift+J (Windows) or F12 (any OS)
+* Firefox: Command+Option+K (Mac) or Ctrl+Shift+K (Windows) or F12 (any OS)
 * Safari: Command+Option+C (but you need to have [developer tools enabled](https://support.apple.com/guide/safari/use-the-developer-tools-in-the-develop-menu-sfri20948/mac) first)
 * Edge: Ctrl+Shift+J or F12
 * Internet Explorer: F12
