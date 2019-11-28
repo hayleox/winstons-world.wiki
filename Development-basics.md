@@ -17,7 +17,13 @@ You can run a test server for the game with these commands in your terminal (acc
 When the game server is running, it will automatically detect when any changes have been made to the game files and refresh your browser page. If the game fails to start or freezes up, there is probably an error; see the next section for more info.
 
 ## Using the JavaScript console
-Using the JavaScript console in your web browser, you can view error/debug messages from the game and issue commands to the game. You can quickly open the JS console with a keyboard shortcut; [this guide](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools#How_to_open_the_devtools_in_your_browser) shows how to do it on every browser and OS.
+Using the JavaScript console in your web browser, you can view error/debug messages from the game and issue commands to the game. Here's the keyboard shortcuts to open the JavaScript console in most popular browsers:
+
+* Chrome: Command+Option+J (Mac) or Ctrl+Shift+J (Windows)
+* Firefox: Command+Option+K (Mac) or Ctrl+Shift+K (Windows)
+* Safari: Command+Option+C (but you need to have [developer tools enabled](https://support.apple.com/guide/safari/use-the-developer-tools-in-the-develop-menu-sfri20948/mac) first)
+* Edge: Ctrl+Shift+J
+* Internet Explorer: F12
 
 Error messages will typically appear in red text in the console. I will try my best to make to make any error messages intuitive for the types of errors that might be caused by common mistakes in level editing. However, if you're seeing something that looks like gibberish, feel free to message me for help.
 
