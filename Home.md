@@ -1,7 +1,8 @@
 Welcome to the ktbgame wiki!
 
-1. [Getting started](./Getting-started)
-1. [Development basics](./Development-basics)
-1. [Using Tiled](./Using-Tiled)
-1. [Editing sprites](./Editing-sprites)
-1. [Building](./Building)
+* [Getting started](./Getting-started)
+* [Development basics](./Development-basics)
+* [Using Tiled](./Using-Tiled)
+* [Editing sprites](./Editing-sprites)
+* [Music and sound effects](./Music-and-sound-effects)
+* [Building](./Building)
