@@ -2,7 +2,7 @@ This page will show you how to create new tile art and add it to the game's tile
 
 **Table of Contents**
 
-* [Opening a tileset in Tiled](#opening-a-tileset-in-tiled
+* [Opening a tileset in Tiled](#opening-a-tileset-in-tiled)
 * [Configuring tile properties](#configuring-tile-properties)
 * [Adding new tiles](#adding-new-tiles)
   * [Multiple tilesets](#multiple-tilesets)
