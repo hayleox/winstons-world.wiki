@@ -18,7 +18,7 @@ To open a map in Tiled, select _File>Open in Tiled_ and then navigate to the app
 Once the map is open, you'll want to pick a layer to edit. The layers are listed near the top left of the program. The purpose of each layer is listed below.
 
 ### Platforms
-The Platforms layer contains all the tiles that make up the game world. You can see all the tiles near the bottom right of the program. The behavior of each tile and how the player can interact with it is defined by the tileset, which you can learn about in the [Editing tilesets](#editing-tilesets) section below. You can learn more about editing the Platforms layer in the [Editing Tile Layers](https://doc.mapeditor.org/en/stable/manual/editing-tile-layers/) section of Tiled's manual.
+The Platforms layer contains all the tiles that make up the game world. You can see all the tiles near the bottom right of the program. The behavior of each tile and how the player can interact with it is defined by the tileset, which you can learn about on the [Tilesets](./Tilesets) page. You can learn more about editing the Platforms layer in the [Editing Tile Layers](https://doc.mapeditor.org/en/stable/manual/editing-tile-layers/) section of Tiled's manual.
 
 ### Mobs
 The Mobs layer defines the starting positions of all the mobs that will appear in this level. A "mob" is basically anything that moves in a level (e.g. the player, enemies, etc). This is an objects layer, which you can learn more about in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
@@ -59,4 +59,4 @@ The easiest way to create is a new map is to simply copy an existing .tmx file t
 
 In order to play your new level in the game, you will need to add it to the `assets/levels.json` file. Open `levels.json` in a text editor (e.g. Atom, Notepad, TextEdit, etc) and add your level to the `list` array. All the levels in the list must be in quotation marks and separated by commas.
 
-To manually switch levels, you can use the `game.level = name` command in the JavaScript console. See [Development basics § Using the JavaScript console](./Development-basics#using-the-javascript-console) for more info.
+To manually switch levels, you can use the `game.level = name` command in the JavaScript console. See [Playtesting § Using the JavaScript console](./Playtesting#using-the-javascript-console) for more info.
