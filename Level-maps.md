@@ -59,4 +59,4 @@ The easiest way to create is a new map is to simply copy an existing .tmx file t
 
 In order to play your new level in the game, you will need to add it to the `assets/levels.json` file. Open `levels.json` in a text editor (e.g. Atom, Notepad, TextEdit, etc) and add your level to the `list` array. All the levels in the list must be in quotation marks and separated by commas.
 
-To manually switch levels, you can use the `game.switchLevel(name)` command in the JavaScript console. See [Development basics § Using the JavaScript console](./Development-basics#using-the-javascript-console) for more info.
+To manually switch levels, you can use the `game.level = name` command in the JavaScript console. See [Development basics § Using the JavaScript console](./Development-basics#using-the-javascript-console) for more info.
