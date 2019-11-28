@@ -1,7 +1,7 @@
 Welcome to the ktbgame wiki!
 
 * [Getting started](./Getting-started)
-* [Testing the game](./Testing-the-game)
+* [Playtesting](./Playtesting)
 * Art and game design
   * [Using Tiled](./Using-Tiled)
   * [Level maps](./Level-maps)
