@@ -5,8 +5,6 @@ Here's how you can work on the game, after you have everything installed.
 * [Running the game server](#running-the-game-server)
 * [Using the JavaScript console](#using-the-javascript-console)
   * [Console commands](#console-commands)
-* [Editing maps and tilesets](#editing-maps-and-tilesets)
-* [Editing art assets](#editing-art-assets)
 
 ## Running the game server
 You can run a test server for the game with these commands in your terminal (access the terminal the same way you did during the "Installing the game" section above).
