@@ -1,1 +1,1 @@
-_[Return to wiki home page](../wiki)_
+_[Go to wiki home page](../wiki)_
