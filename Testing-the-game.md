@@ -54,9 +54,3 @@ In addition to viewing messages, the console can also be used for sending comman
     * to disable: `scene.debug = false`
 
 For programmers or advanced users, you can change just about anything using the global variable `game`, which contains the [Phaser.Game](https://photonstorm.github.io/phaser3-docs/Phaser.Game.html) instance. Additionally, the global variable `scene` contains a reference to the current GameScene instance (assuming there is one).
-
-## Editing maps and tilesets
-See [Using Tiled](./Using-Tiled).
-
-## Editing art assets
-Except for tilesets, all images are located in the `assets/images/` folder. For existing images, you can edit them to your heart's content in whatever image editor you like, as long as you do not change the size or file format of the image. If there's a new image you would like to add, it will need to be programmed into the game first.
