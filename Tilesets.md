@@ -1,4 +1,4 @@
-This page will show you how to create new tile art and add it to the game's tileset. You may want to read [Using Tiled](./Using-Tiled) before this page, as it is an introduction to the software.
+This page will show you how to create new tile art and add it to the game's tileset. You may want to read [Intro to Tiled](./Intro-to-Tiled) before this page.
 
 **Table of Contents**
 
