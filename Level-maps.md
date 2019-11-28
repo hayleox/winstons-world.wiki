@@ -1,4 +1,4 @@
-This page will show you how to work on tilemaps using the Tiled level editor. You may want to read [Intro to Tiled](./Intro to Tiled) before this page.
+This page will show you how to work on tilemaps using the Tiled level editor. You may want to read [Intro to Tiled](./Intro-to-Tiled) before this page.
 
 **Table of Contents**
 
