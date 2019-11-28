@@ -10,4 +10,4 @@ Welcome to the ktbgame wiki!
   * [Other art assets](./Other-art-assets)
   * [Music and sound effects](./Music-and-sound-effects)
 * Programming
-** [Building](./Building)
+  * [Building](./Building)
