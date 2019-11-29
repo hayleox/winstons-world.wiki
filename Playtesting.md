@@ -31,12 +31,13 @@ In the console, there are three main types of messages that will appear: info, w
 * **warn**: Warning messages indicate that something unexpected has occurred which might be a problem. The game will usually continue running when a warning occurs. Warnings typically appear in yellow.
 * **error**: Error messages indicate that something very bad has happened, and all or part of the game has crashed. Errors typically appear in red.
 
-There are tons of warning/error messages that can occur; far more than I could list here. However, there are a few custom error types used in this game:
+There are tons of warning/error messages that can occur; far more than I could list here. However, there are a few common message types used in this game:
 
-* **Uncaught ImpossibleStateError**: This means that the game has entered a state that isn't supposed to be possible. This means that a bug has occurred, so you should report it to a developer.
-* **Uncaught TilemapError**: This means that something is misconfigured in the level map, which you will need to fix in Tiled. The error message will include a description of the issue and the name of the map, and if applicable, the name of the layer in the map and the ID number of the object within that layer (object IDs can be seen in the Properties panel in Tiled).
+* **`Uncaught ImpossibleStateError`**: This error means that the game has entered a state that isn't supposed to be possible. This means that a bug has occurred, so you should report it to a developer.
+* **`Uncaught TilemapError`**: This error means that something is misconfigured in the level map, which you will need to fix in Tiled. The error message will include a description of the issue and the name of the map, and if applicable, the name of the layer in the map and the ID number of the object within that layer (object IDs can be seen in the Properties panel in Tiled).
   * example: `Uncaught TilemapError: Unknown 'type' on Player object #38 (Messages layer on test2 map)`
     * This indicates that the game didn't recognize the type of an object. We can see that this is a Player object, but it's in the Messages layer – someone must have accidentally put it there instead of in the Mobs layer.
+* **`Invalid Tilemap Layer ID`**: This warning means that your map is missing one of its layers. This is technically fine – only the Platforms layer is required by the game – but you may want to add the missing layer so you can utilize all the game's functionality.
 
 ### Console commands
 In addition to viewing messages, the console can also be used for sending commands. Some of the commands include variables which you can replace. When inputting a text variable, you must surround it with quotes (numbers and true/false values do not need quotes, however). Here are some particularly useful commands:
@@ -58,8 +59,8 @@ In addition to viewing messages, the console can also be used for sending comman
     * **`mob.jumpVel = n`** – Sets the jump speed to `n`
     * **`mob.iceAccel = n`** – Sets the ice physics acceleration to `n`
     * Any of the functions/variables available for ArcadeSprites, as listed [in Phaser's API docs](https://photonstorm.github.io/phaser3-docs/Phaser.Physics.Arcade.Sprite.html).
-  * **`scene.mobFactory.make(type, x, y)`** – Creates a mob of a given type at coordinates (x, y). The mob types are the same as those that can be added to the Mobs layer in Tiled.
-    * example: `scene.mobFactory.make("DinoDog", 100, 200)` – Creates a DinoDog at x=100, y=200
+  * **`scene.layers.mobs.quickMake(type, x, y)`** – Creates a mob of a given type at coordinates (x, y). The mob types are the same as those that can be added to the Mobs layer in Tiled.
+    * example: `scene.layers.mobs.quickMake("DinoDog", 100, 200)` – Creates a DinoDog at x=100, y=200
 * **Physics**
   * **`scene.debug = true`** – Turns on physics debug mode. Debug mode can also be toggled with the backtick/tilde key.
     * to disable: `scene.debug = false`
