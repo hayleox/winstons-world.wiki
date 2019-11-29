@@ -5,6 +5,7 @@ This page will show you how to work on tilemaps using the Tiled level editor. Yo
 * [Opening a map](#opening-a-map)
 * [Layers](#layers)
   * [Platforms](#platforms)
+  * [Background](#background)
   * [Mobs](#mobs)
   * [Messages](#messages)
 * [Saving and exporting](#saving-and-exporting)
@@ -20,6 +21,9 @@ Once the map is open, you'll want to pick a layer to edit. The layers are listed
 ### Platforms
 The Platforms layer contains all the tiles that make up the game world. You can see all the tiles near the bottom right of the program. The behavior of each tile and how the player can interact with it is defined by the tileset, which you can learn about on the [Tilesets](./Tilesets) page. You can learn more about editing the Platforms layer in the [Editing Tile Layers](https://doc.mapeditor.org/en/stable/manual/editing-tile-layers/) section of Tiled's manual.
 
+### Background
+The Background layer is another tile layer. Unlike the Platforms layer, however, all tiles in the Background layer will not have collision, and they will be slightly darkened when they appear in the game (unfortunately, there is no way to make them show up darker in Tiled as well).
+
 ### Mobs
 The Mobs layer defines the starting positions of all the mobs that will appear in this level. A "mob" is basically anything that moves in a level (e.g. the player, enemies, etc). This is an objects layer, which you can learn more about in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
 
@@ -28,28 +32,35 @@ All the available mobs can be found in Mobs folder of the Templates panel. Make 
 Here are the currently available types of mobs:
 
 * **Player**: The player's avatar (N.B. There must be precisely one of these in every map.)
-* **DinoDog**: A simple enemy which patrols the area around where it spawned. It will turn around either when it gets too far from its spawn, or when it runs into a wall.
+* **Worm**: A very simple enemy with no AI; it just sits there.
+* **DinoDog**: An enemy which patrols the area around where it spawned. It will turn around either when it gets too far from its spawn, or when it runs into a wall.
   * Custom properties:
-    * **range**: The range defines how far DinoDog will walk from its spawn point (in either direction) before it decides to turn around. Note that DinoDogs are affected by ice physics, so they will slide a bit further out of the range when they're on ice. If you would like to disable the range (meaning it will only turn around if it hits a wall), set the range to -1.
     * **goLeft**: If checked, the DinoDog will be moving left when it spawns; otherwise, it'll be moving right.
+    * **range**: The range defines how far DinoDog will walk from its spawn point (in either direction) before it decides to turn around. Note that DinoDogs are affected by ice physics, so they will slide a bit further out of the range when they're on ice. If you would like to disable the range (meaning it will only turn around if it hits a wall), set the range to -1.
+* **BigButton**: A button which can be jumped on to trigger events. It can trigger a message, warp the player to a different level, or do both in sequence.
+  * Custom properties:
+    * **messageDuration**: How long (in milliseconds) the message will remain visible. If there is no message, set this to -1.
+    * **messageText**: A message to be display, if you want. You must also set a messageDuration if you set this.
+    * **playerOnly**: If checked, only the player can trigger this button. If unchecked, any mob can trigger it (dunno why you'd want this, but it's there).
+    * **warpTo**: The ID of a level to warp the player to. If there is a message, the player will not be warped until the messageDuration expires; otherwise, they will be warped immediately. If this is left blank, the player will not be warped.
 
 ### Messages
 The Messages layer contains invisible triggers for messages to be shown to the player. This is an objects layer, which you can learn more about in the [Working with Objects](https://doc.mapeditor.org/en/stable/manual/objects/) section of Tiled's manual.
 
-All the available mobs can be found in Messages folder of the Templates panel. Make sure you have the Messages layer selected, then just drag-and-drop the template you want into the map. Once you've placed a message, you can grab the arrow-shaped handholds to resize it. Here are all the available message types:
+All the available messages can be found in Messages folder of the Templates panel. Make sure you have the Messages layer selected, then just drag-and-drop the template you want into the map. Once you've placed a message, you can grab the arrow-shaped handholds to resize it. All message types support these custom properties:
 
-* **AreaMessage**: This is currently the only type of message. An AreaMessage only appears while the player is standing within the rectangle, and it disappears as soon as they exit.
+* **text**: The text of the message to be displayed
+* **repeat**: How many times can this message be displayed before it is disabled? If you want a message to last forever, set this to -1.
+
+Here are all the available message types:
+
+* **AreaMessage**: AreaMessages appear while the player is standing within the rectangle, and disappear as soon as they exit.
+  * No custom properties besides the ones listed above.
+* **TimedMessage**: TimedMessages appear when the player enters the rectangle, and disappear after a set length of time.
   * Custom properties:
-    * **text**: The text of the message to be displayed
+    * **duration**: How long (in milliseconds) the message should remain visible for
 
-All text fields use the font [Fool](https://arcade.itch.io/fool), which has a fairly limited character set, so you might not be able to use some punctuation (you can see the full character set at that link. In addition, the text fields also support displaying keyboard and gamepad icons; for example, you can do `Press <button_a> to jump!`. All the names of supported characters are listed in [`src/Utils/buttonchars.js`](https://github.com/oxguy3/ktbgame/blob/master/src/Utils/buttonchars.js); you must surround the names with angle brackets (`<>`) to use them. The corresponding icons can be seen in [`assets/fonts/foolplus.png`](https://github.com/oxguy3/ktbgame/blob/master/assets/fonts/foolplus.png) (this image also includes all the Fool font characters, but in a jumbled order).
-
-This system doesn't give the level designer much control yet, so it will likely be expanded in the future. Here are some possible new controls I could add to Tiled (let me know which options you want):
-
-* Messages that stop the game until the player presses a button?
-* Messages that appear only once (instead of every time the player re-enters the trigger area)?
-* Messages which use a timer to dictate when they disappear?
-* Messages with alternately-styled dialog boxes (e.g. one for narrator, one for other characters, etc)?
+All text fields use the font [Fool](https://arcade.itch.io/fool), which has a fairly limited character set, so you might not be able to use some punctuation (you can see the full character set at that link). In addition, the text fields also support displaying keyboard and gamepad icons; for example, you can do `Press <button_a> to jump!`. All the names of supported characters are listed in [`src/Utils/buttonchars.js`](https://github.com/oxguy3/ktbgame/blob/master/src/Utils/buttonchars.js); you must surround the names with angle brackets (`<>`) to use them. The corresponding icons can be seen in [`assets/fonts/foolplus.png`](https://github.com/oxguy3/ktbgame/blob/master/assets/fonts/foolplus.png) (this image also includes all the Fool font characters, but in a jumbled order).
 
 ## Saving and exporting
 When you are ready to save the changes you've made to a level, you will need to both save the map and export it. Saving the map is just Command+S/Ctrl+S (or _File>Save_). You will then need to export it as a JSON file. The JSON file should be placed in the same directory (`assets/tilemaps/`) and should have the same name besides the extension (e.g. you should export `level1.tmx` to `level1.json`). You can export with Command+E/Ctrl+E (or _File>Export_). It may ask if you want to replace the existing file – as long as the filename is correct, you can click "Yes".
