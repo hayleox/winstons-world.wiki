@@ -4,6 +4,7 @@ Here's how you can work on the game, after you have everything installed.
 
 * [Running the game server](#running-the-game-server)
 * [Using the JavaScript console](#using-the-javascript-console)
+  * [Reading error messages](#reading-error-messages)
   * [Console commands](#console-commands)
 
 ## Running the game server
@@ -23,7 +24,19 @@ Using the JavaScript console in your web browser, you can view error/debug messa
 * Edge: Ctrl+Shift+J or F12
 * Internet Explorer: F12
 
-Error messages will typically appear in red text in the console. I will try my best to make to make any error messages intuitive for the types of errors that might be caused by common mistakes in level editing. However, if you're seeing something that looks like gibberish, feel free to message me for help.
+### Reading error messages
+In the console, there are three main types of messages that will appear: info, warn, and error.
+
+* **info**: Info messages indicate that something good/neutral has occurred.
+* **warn**: Warning messages indicate that something unexpected has occurred which might be a problem. The game will usually continue running when a warning occurs. Warnings typically appear in yellow.
+* **error**: Error messages indicate that something very bad has happened, and all or part of the game has crashed. Errors typically appear in red.
+
+There are tons of warning/error messages that can occur; far more than I could list here. However, there are a few custom error types used in this game:
+
+* **Uncaught ImpossibleStateError**: This means that the game has entered a state that isn't supposed to be possible. This means that a bug has occurred, so you should report it to a developer.
+* **Uncaught TilemapError**: This means that something is misconfigured in the level map, which you will need to fix in Tiled. The error message will include a description of the issue and the name of the map, and if applicable, the name of the layer in the map and the ID number of the object within that layer (object IDs can be seen in the Properties panel in Tiled).
+  * example: `Uncaught TilemapError: Unknown 'type' on Player object #38 (Messages layer on test2 map)`
+    * This indicates that the game didn't recognize the type of an object. We can see that this is a Player object, but it's in the Messages layer – someone must have accidentally put it there instead of in the Mobs layer.
 
 ### Console commands
 In addition to viewing messages, the console can also be used for sending commands. Some of the commands include variables which you can replace. When inputting a text variable, you must surround it with quotes (numbers and true/false values do not need quotes, however). Here are some particularly useful commands:
