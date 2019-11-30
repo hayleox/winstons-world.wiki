@@ -8,7 +8,7 @@ Here's how you can work on the game, after you have everything installed.
   * [Console commands](#console-commands)
 
 ## Running the game server
-You can run a test server for the game with these commands in your terminal (access the terminal the same way you did during the "Installing the game" section above).
+You can run a test server for the game with these commands in your terminal (access the terminal the same way you did during in the [Getting started § Installing the game](Getting-started#installing-the-game) section).
 
 * `npm run play`: Launches the test server and opens it in your web browser.
 * `npm run start`: Launches the test server without opening it in your browser (useful if you already have it open and don't want a second tab).
