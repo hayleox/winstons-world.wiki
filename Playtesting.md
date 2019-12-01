@@ -31,6 +31,8 @@ In the console, there are three main types of messages that will appear: info, w
 * **warn**: Warning messages indicate that something unexpected has occurred which might be a problem. The game will usually continue running when a warning occurs. Warnings typically appear in yellow.
 * **error**: Error messages indicate that something very bad has happened, and all or part of the game has crashed. Errors typically appear in red.
 
+In most cases, the error message you should pay the most attention to is the **earliest one**; that is, the one that happened first and appears highest in the console log. Often, an error can have cascading effects and cause many other errors to happen, but you'll want to look at the original error to see what's actually gone wrong.
+
 There are tons of warning/error messages that can occur; far more than I could list here. However, there are a few common message types used in this game:
 
 * **`Uncaught ImpossibleStateError`**: This error means that the game has entered a state that isn't supposed to be possible. This means that a bug has occurred, so you should report it to a developer.
