@@ -37,7 +37,7 @@ There are tons of warning/error messages that can occur; far more than I could l
 
 * **`Uncaught ImpossibleStateError`**: This error means that the game has entered a state that isn't supposed to be possible. This means that a bug has occurred, so you should report it to a developer.
 * **`Uncaught TilemapError`**: This error means that something is misconfigured in the level map, which you will need to fix in Tiled. The error message will include a description of the issue and the name of the map, and if applicable, the name of the layer in the map and the ID number of the object within that layer (object IDs can be seen in the Properties panel in Tiled).
-  * example: `Uncaught TilemapError: Unknown 'type' on Player object #38 (Messages layer on test2 map)`
+  * example: `Uncaught TilemapError: Player object #38: Unknown 'type' (Messages layer on test2 map)`
     * This indicates that the game didn't recognize the type of an object. We can see that this is a Player object, but it's in the Messages layer – someone must have accidentally put it there instead of in the Mobs layer.
 * **`Invalid Tilemap Layer ID`**: This warning means that your map is missing one of its layers. This is technically fine – only the Platforms layer is required by the game – but you may want to add the missing layer so you can utilize all the game's functionality.
 
