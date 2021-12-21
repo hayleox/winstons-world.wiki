@@ -55,4 +55,4 @@ Git is an extremely popular tool to manage code/assets/etc used by virtually eve
 GitHub fortunately has a lot of tools and guides to make Git a lot easier to use. I recommend first following [their Hello World guide](https://guides.github.com/activities/hello-world/) to learn the very basics of Git and how to use GitHub's website, and then do [their tutorial for GitHub Desktop](https://help.github.com/en/desktop/getting-started-with-github-desktop/creating-your-first-repository-using-github-desktop), which is an app that runs on your computer (which you'll need in order to run the game on your computer).
 
 ## Next steps
-Now that you have everything installed, check out the [Development Basics](./Development-Basics) page to start working on the game.
+Now that you have everything installed, check out the [Playtesting](./Playtesting) page or the other "Art and game design" pages listed in the sidebar to begin working on the game.
